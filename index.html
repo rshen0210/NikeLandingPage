@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Landing Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="header">
+        <img id="header-img" src="https://cdn.freebiesupply.com/logos/large/2x/nike-4-logo-svg-vector.svg">
+        <nav id="nav-bar">
+            <a class="nav-link" href="#features">Features</a>
+            <a class="nav-link" href="#popular">Popular Athletes</a>
+            <a class="nav-link" href="#shop">Shop</a>
+        </nav>
+    </header>
+    <section id="subscription">
+        <form id="form" action="https://www.freecodecamp.com/email-submit">
+            <label for="email">Subscribe to our newsletter:</label>
+            <br>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            <input id="submit" type="submit"></input>
+        </form>
+    </section>
+    <section id="features">
+        <ul class="features-list">
+            <li>
+                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Quality Icon" class="feature-icon" width="48" height="48">
+                <div class="feature-content">
+                    <h3>Premium Quality</h3>
+                    <p>Shop the latest Nike gear made with cutting-edge materials and innovative design for peak performance and comfort.</p>
+                </div>
+            </li>
+            <li>
+                <img src="https://cdn-icons-png.flaticon.com/512/104/104678.png" alt="Shipping Icon" class="feature-icon" width="48" height="48">
+                <div class="feature-content">
+                    <h3>Fast & Free Shipping</h3>
+                    <p>Enjoy free shipping on all orders and get your Nike products delivered quickly to your doorstep.</p>
+                </div>
+            </li>
+            <li>
+                <img src="https://cdn-icons-png.flaticon.com/512/929/929426.png" alt="Returns Icon" class="feature-icon" width="48" height="48">
+                <div class="feature-content">
+                    <h3>Easy Returns</h3>
+                    <p>Not satisfied? Nike offers hassle-free returns so you can shop with confidence.</p>
+                </div>
+            </li>
+            <li>
+                <img src="https://cdn-icons-png.flaticon.com/512/1828/1828885.png" alt="Membership Icon" class="feature-icon" width="48" height="48">
+                <div class="feature-content">
+                    <h3>Exclusive Member Benefits</h3>
+                    <p>Join Nike Membership for early access to new releases, special offers, and personalized recommendations.</p>
+                </div>
+            </li>
+        </ul>
+        <iframe
+            id="video"
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/RXJ6k-_yE6A"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+    </section>
+    <section id="popular"></section>
+    <section id="shop">
+        <form id="form">
+            <div class="product">
+                <div class="product-header">
+                    <label>Long Jump</label>
+                </div>
+                <ul>
+                    <li>Tailored towards faster and springier jumpers</li>
+                    <li>Includes a carbon plate within the shoe for maximum elasticity</li>
+                    <li>Lightweight and breathable material for comfort</li>
+                </ul>
+                <label for="long_jump">$143.34</label>
+                <input type="checkbox" id="long_jump" name="long_jump">
+            </div>
+            <div class="product">
+                <div class="product-header">
+                    <label>High Jump</label>
+                </div>
+                <ul>
+                    <li>Designed for optimal vertical lift</li>
+                    <li>Extra heel support for safe landings</li>
+                    <li>Flexible forefoot for powerful takeoff</li>
+                </ul>
+                <label for="high_jump">$156.99</label>
+                <input type="checkbox" id="high_jump" name="high_jump">
+            </div>
+            <div class="product">
+                <div class="product-header">
+                    <label>Triple Jump</label>
+                </div>
+                <ul>
+                    <li>Reinforced midsole for hop, step, and jump phases</li>
+                    <li>Durable outsole for repeated impacts</li>
+                    <li>Secure fit to prevent foot slippage</li>
+                </ul>
+                <label for="triple_jump">$162.50</label>
+                <input type="checkbox" id="triple_jump" name="triple_jump">
+            </div>
+        </form>
+    </section>
+</body>
+</html>
